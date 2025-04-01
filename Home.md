@@ -29,3 +29,9 @@ A interface do sistema deve ser responsiva e funcionar bem tanto em dispositivos
 O sistema deve ser seguro, protegendo as informações do usuário e garantindo a confidencialidade dos dados.
 
 O sistema deve ser altamente disponível, operando 24 horas por dia, 7 dias por semana, sem interrupções frequentes.
+
+4. Design da Solução
+5. Implementação
+6. Testes e Validação
+7. Instruções de Uso
+8. Considerações Finais
