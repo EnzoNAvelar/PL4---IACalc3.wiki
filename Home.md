@@ -10,6 +10,7 @@ Stakeholders: O projeto atende principalmente estudantes universitários de áre
 Necessidades: Há uma demanda por soluções que ajudem na compreensão dos conceitos complexos de Cálculo 3. A ferramenta precisa ser capaz de resolver problemas, fornecer explicações detalhadas e apresentar representações gráficas que ajudem na visualização das soluções.
 
 3. Requisitos
+
 3.1 Requisitos Funcionais
 O sistema deve permitir que os usuários insiram problemas de Cálculo 3 em formato de texto ou por upload de imagem.
 
